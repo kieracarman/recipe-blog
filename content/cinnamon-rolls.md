@@ -30,11 +30,10 @@ all the yudane
 **Workflow**
 1. Bulk rise 60-90 min at room temp until doubled
 2. Chill dough 15-20 min (optional, for cleaner rolling)
-3. Sheet to ~30 x 40cm, spread filling, leave 2cm bare strip on far edge
-4. Roll from the long side, seal seam, slice 12 x ~95g
+3. Sheet to long ribbon 12cm wide, spread filling, leave 2cm bare strip on far edge
+4. Roll from the long side, seal seam, slice 6 x ~2cm
 5. Pan up, proof 60-75 min at 80F/75% RH (or ~90 min ambient) to poke test
-6. Bake 375-400F to internal 190-200F (~16-18 min)
-7. Brush with simple syrup out of the oven
+6. Bake 400F to internal 190-200F (~10-12 min)
 
 **Overnight option**
 - Reduce yeast to 6g
